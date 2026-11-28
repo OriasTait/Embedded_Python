@@ -33,6 +33,27 @@ of the Python script invocation methods in a .NET environment.
 This project contains a test harness for the Python_API NET Standard project, allowing for testing
 of the Python script invocation methods in a .NET Standard environment.
 
+# Methods
+## Initialize
+This method initializes the Python environment by setting the necessary environment variables and
+verifying that the Python executable exists in the expected location. It returns a boolean
+indicating success or failure, along with an error message if initialization fails.
+
+### Example
+```csharp
+// Create an instance of the Python_API class
+Python_API My_Python_API = new();
+
+// Initialize the Python environment and capture any error messages
+string Result_Message = My_Python_API.Initialize_Python();
+
+// Check if there was an error message and print it to the console
+if (!string.IsNullOrEmpty(Result_Message))
+{
+    Console.WriteLine(Result_Message);
+}
+```
+
 =============
 
 # Overview

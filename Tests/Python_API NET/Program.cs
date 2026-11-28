@@ -29,6 +29,8 @@ namespace Python_API_NET
 
             // Create an instance of the Python_API class
             Python_API My_Python_API = new();
+
+            // Initialize the Python environment and capture any error messages
             string Result_Message = My_Python_API.Initialize_Python();
 
             // Check if there was an error message and print it to the console

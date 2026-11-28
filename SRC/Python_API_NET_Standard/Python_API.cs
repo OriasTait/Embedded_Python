@@ -1,4 +1,4 @@
-﻿using Python_API;
+﻿using Orias_Python_API;
 using System;
 
 namespace Python_API_NET_Standard
@@ -11,6 +11,6 @@ namespace Python_API_NET_Standard
 
             Embedded_Python My_Embedded_Python = new Embedded_Python();
             My_Embedded_Python.Initialize();
-        }
-    }
-}
+        } // public void The_Test()
+    } // public partial class Python_API
+} // namespace Python_API_NET_Standard

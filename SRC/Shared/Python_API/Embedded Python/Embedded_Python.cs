@@ -3,7 +3,7 @@ using System.Collections.Generic;
 using System.IO;
 using System.Text;
 
-namespace Python_API
+namespace Orias_Python_API
 {
     internal partial class Embedded_Python
     {
@@ -12,7 +12,6 @@ namespace Python_API
         private string Python_Lib = string.Empty;
         private string Python_Exe = string.Empty;
 
-        public string? Error_Message { get => _Error_Message;/* private set => _Error_Message = value; */}
-        private string _Error_Message = string.Empty;
+        public string Error_Message = string.Empty;
     } // internal partial class Embedded_Python
-} // namespace Python_API
+} // namespace Orias_Python_API

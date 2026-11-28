@@ -1,7 +1,8 @@
-﻿using Python_API;
-using System;
+﻿using System;
 
-namespace Python_API_NET
+#pragma warning disable IDE0130 // Namespace does not match folder structure
+namespace Orias_Python_API
+#pragma warning restore IDE0130 // Namespace does not match folder structure
 {
     public partial class Python_API
     {

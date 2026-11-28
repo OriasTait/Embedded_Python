@@ -3,7 +3,7 @@ using System.Collections.Generic;
 using System.IO;
 using System.Text;
 
-namespace Python_API
+namespace Orias_Python_API
 {
     internal partial class Embedded_Python
     {
@@ -44,7 +44,7 @@ namespace Python_API
             // Capture the error message if python.exe is not found
             if (!File.Exists(Python_Exe))
             {
-                _Error_Message = $"python.exe not found at: {Python_Exe}";
+                Error_Message = $"python.exe not found at: {Python_Exe}";
                 Results = false;
             }
 

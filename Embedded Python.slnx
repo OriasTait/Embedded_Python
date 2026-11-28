@@ -1,0 +1,19 @@
+<Solution>
+  <Folder Name="/Solution Items/">
+    <File Path="README.md" />
+  </Folder>
+  <Folder Name="/SRC/" />
+  <Folder Name="/SRC/Python_API .NET 10/">
+    <Project Path="SRC/Python_API_NET/Python_API_NET.csproj" Id="b1a16aa8-53d7-4823-88da-e855cbf8b6e4" />
+  </Folder>
+  <Folder Name="/SRC/Python_API NET Standard/">
+    <Project Path="SRC/Python_API_NET_Standard/Python_API_NET_Standard.csproj" Id="eec09709-fe35-433f-9449-7632a6dac327" />
+  </Folder>
+  <Folder Name="/SRC/Shared/">
+    <Project Path="SRC/Shared/Python_API/Python_API.shproj" Id="5eb98b0d-63f7-4a31-8e6f-1d9fa4ea3f49" />
+  </Folder>
+  <Folder Name="/Tests/" />
+  <Folder Name="/Tests/Python_ API Net/">
+    <Project Path="Tests/Python_API NET/Python_API NET.csproj" Id="983b044b-6441-411e-a268-7a69030cfd21" />
+  </Folder>
+</Solution>

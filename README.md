@@ -1,5 +1,26 @@
-﻿# Overview of the solution
+﻿# Overview
+This solution demonstrates embedding a Python runtime as part of the solution and invoking Python
+scripts from managed C#.  This provides the ability to ship a Python runtime with the application
+and invoke scripts without requiring a separate Python installation on the target machine.
 
+# Projects
+## Python_API .NET 10
+This project contains the methods for invoking Python scripts from C#, providing an Application
+Programming Interface (API) for Python script execution.  This is compiled against .NET 10 and
+can be referenced by other .NET projects.
+
+## Python_API NET Standard
+This project contains the methods for invoking Python scripts from C#, providing an Application
+Programming Interface (API) for Python script execution.  This is compiled against .NET
+Standard 2.1 and can be referenced by other .NET standard projects.
+
+## Shared/Python_API
+This project contains the shared methods for invoking Python scripts from C#, providing a single
+source for the code used in the other projects.
+
+=============
+
+# Overview
 This solution demonstrates embedding a Python runtime from a local `py_e` distribution
 and invoking Python scripts from managed C#, with parallel implementations targeting
 both .NET Framework 4.8 and .NET 8.0. The focus is on reliable process execution,

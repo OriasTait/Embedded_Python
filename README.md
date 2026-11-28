@@ -9,14 +9,26 @@ This project contains the methods for invoking Python scripts from C#, providing
 Programming Interface (API) for Python script execution.  This is compiled against .NET 10 and
 can be referenced by other .NET projects.
 
+This creates the class library Python_API.
+
 ## Python_API NET Standard
 This project contains the methods for invoking Python scripts from C#, providing an Application
 Programming Interface (API) for Python script execution.  This is compiled against .NET
 Standard 2.1 and can be referenced by other .NET standard projects.
 
+This creates the class library Python_API.
+
 ## Shared/Python_API
 This project contains the shared methods for invoking Python scripts from C#, providing a single
 source for the code used in the other projects.
+
+## Tests/Python_API NET
+This project contains a test harness for the Python_API NET project, allowing for testing
+of the Python script invocation methods in a .NET environment.
+
+## Tests/Python_API NET Standard
+This project contains a test harness for the Python_API NET Standard project, allowing for testing
+of the Python script invocation methods in a .NET Standard environment.
 
 =============
 

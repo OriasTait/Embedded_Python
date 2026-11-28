@@ -12,4 +12,13 @@
     <ProjectReference Include="..\..\SRC\Python_API_NET\Python_API_NET.csproj" />
   </ItemGroup>
 
+  <ItemGroup>
+		<!-- Copy Python executable from Builds directory to output directory -->
+		<None Include="..\..\Builds\Python\3.13.7\**\*">
+      <Link>Python\%(RecursiveDir)%(Filename)%(Extension)</Link>
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+      <TargetPath>Python\%(RecursiveDir)%(Filename)%(Extension)</TargetPath>
+    </None>
+  </ItemGroup>
+
 </Project>

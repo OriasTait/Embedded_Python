@@ -16,4 +16,7 @@
   <Folder Name="/Tests/Python_ API Net/">
     <Project Path="Tests/Python_API NET/Python_API NET.csproj" Id="983b044b-6441-411e-a268-7a69030cfd21" />
   </Folder>
+  <Folder Name="/Tests/Python_API NET Standard/">
+    <Project Path="Tests/Python_API NET Standard/Python_API NET Standard.csproj" Id="577edf6f-9789-48a2-b4f8-e40b492d7181" />
+  </Folder>
 </Solution>

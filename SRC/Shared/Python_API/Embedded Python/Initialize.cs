@@ -7,13 +7,6 @@ namespace Python_API
 {
     internal partial class Embedded_Python
     {
-        // Centralized Python configuration (initialized in Initialize_Python)
-        private string Python_Home = string.Empty;
-        private string Python_Lib = string.Empty;
-        private string Python_Exe = string.Empty;
-
-        public string Error_Message = string.Empty;
-
         public bool Initialize()
         /*
         ===========================================================================================
@@ -33,7 +26,7 @@ namespace Python_API
             //=============
             // Variables - Standard
             //=============
-            bool Results = false;
+            bool Results = true;
             string baseDir = AppDomain.CurrentDomain.BaseDirectory;
 
             //=============
@@ -48,16 +41,11 @@ namespace Python_API
             //=============
             // Body
             //=============
+            // Capture the error message if python.exe is not found
             if (!File.Exists(Python_Exe))
             {
-                Error_Message = $"python.exe not found at: {Python_Exe}";
-                Console.Error.WriteLine(Error_Message);
-                //return false;
-            }
-            else
-            {
-                Console.WriteLine($"Python environment initialized successfully.");
-                Results = true;
+                _Error_Message = $"python.exe not found at: {Python_Exe}";
+                Results = false;
             }
 
             //=============

@@ -23,10 +23,30 @@ namespace Python_API_NET
         =======================================================================================
         */
         {
+            bool Good_Status = true;
+
             Console.WriteLine(".NET Testing\n");
 
+            // Create an instance of the Python_API class
             Python_API My_Python_API = new();
-            My_Python_API.The_Test();
+            string Result_Message = My_Python_API.Initialize_Python();
+
+            // Check if there was an error message and print it to the console
+            if (!string.IsNullOrEmpty(Result_Message))
+            {
+                Console.WriteLine(Result_Message);
+                Good_Status = false;
+            }
+
+            if (Good_Status)
+            {
+                Console.WriteLine("Python_API NET test completed successfully.");
+                // Run the Python Script
+            }
+            else
+            {
+                Console.WriteLine("Python_API NET test failed.");
+            }
 
             Console.ReadKey();
         } // static void Main()

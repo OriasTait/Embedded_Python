@@ -23,7 +23,7 @@ namespace Python_API_NET_Standard
         =======================================================================================
         */
         {
-            Console.WriteLine(".NET Testing\n");
+            Console.WriteLine("NET standard Testing\n");
 
             Python_API My_Python_API = new();
             My_Python_API.The_Test();

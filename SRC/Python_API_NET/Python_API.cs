@@ -5,17 +5,45 @@ namespace Python_API_NET
 {
     public partial class Python_API
     {
-        public void The_Test()
+        public string Initialize_Python()
+        /*
+        ===========================================================================================
+        PURPOSE:
+        This method serves as a test harness for the Python_API class. It creates an instance of the
+        Embedded_Python class and calls its Initialize() method to demonstrate the functionality of
+        the Python_API class and the Embedded_Python class.
+        -------------------------------------------------------------------------------------------
+        PARAMETERS:
+        - None
+        -------------------------------------------------------------------------------------------
+        OUTPUT:
+        - This method does not return any value. It prints the results of the test to the console.
+        ===========================================================================================
+        */
         {
-            Console.WriteLine("Hello from The Test!");
+            //=============
+            // Variables - Standard
+            //=============
+            string Result_Message = string.Empty;
 
+            //=============
+            // Setup Environment
+            //=============
             Embedded_Python My_Embedded_Python = new();
-            bool fred = My_Embedded_Python.Initialize();
-            Console.WriteLine($"Python initialization result: {fred}");
-            if (!fred)
+            bool Initialized = My_Embedded_Python.Initialize();
+
+            //=============
+            // Body
+            //=============
+            if (!Initialized)
             {
-                Console.WriteLine($"Error Message: {My_Embedded_Python.Error_Message}");
+                Result_Message = $"Error Message: {My_Embedded_Python.Error_Message}";
             }
-        }
+
+            //=============
+            // Cleanup Environment
+            //=============
+            return Result_Message;
+        } // public string Initialize_Python()
     } // public partial class Python_API
 } // namespace Python_API_NET

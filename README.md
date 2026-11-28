@@ -3,6 +3,9 @@ This solution demonstrates embedding a Python runtime as part of the solution an
 scripts from managed C#.  This provides the ability to ship a Python runtime with the application
 and invoke scripts without requiring a separate Python installation on the target machine.
 
+The Python_API library assumes that the Python runtime is located in the root of the application
+directory in a folder named `Python`.
+
 # Projects
 ## Python_API .NET 10
 This project contains the methods for invoking Python scripts from C#, providing an Application

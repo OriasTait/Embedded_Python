@@ -9,6 +9,7 @@
     <Import_RootNamespace>Python_API</Import_RootNamespace>
   </PropertyGroup>
   <ItemGroup>
-    <Compile Include="$(MSBuildThisFileDirectory)Embedded_Python.cs" />
+    <Compile Include="$(MSBuildThisFileDirectory)Embedded Python\Initialize.cs" />
+    <Compile Include="$(MSBuildThisFileDirectory)Embedded Python\Embedded_Python.cs" />
   </ItemGroup>
 </Project>

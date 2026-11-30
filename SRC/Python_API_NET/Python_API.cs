@@ -6,6 +6,21 @@ namespace Orias_Python_API
 {
     public partial class Python_API
     {
+        private string _Error_Message = string.Empty;
+        public string Error_Message
+        { 
+            get { return _Error_Message; } 
+        }
+
+        public string Python_State
+        {
+            get
+            {
+                return _Python_State;
+            }
+        }
+        private string _Python_State;
+
         public string Initialize_Python()
         /*
         ===========================================================================================
@@ -38,13 +53,14 @@ namespace Orias_Python_API
             //=============
             if (!Initialized)
             {
-                Result_Message = $"Error Message: {My_Embedded_Python.Error_Message}";
+                _Python_State = My_Embedded_Python.Python_State;
+                _Error_Message = $"Error Message: {My_Embedded_Python.Error_Message}";
             }
 
             //=============
             // Cleanup Environment
             //=============
-            return Result_Message;
+            return Error_Message;
         } // public string Initialize_Python()
     } // public partial class Python_API
 } // namespace Python_API_NET

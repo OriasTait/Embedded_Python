@@ -36,7 +36,7 @@ namespace Orias_Python_API
             Python_Lib = Path.Combine(Python_Home, "Lib");
             Environment.SetEnvironmentVariable("PYTHONHOME", Python_Home);
             Environment.SetEnvironmentVariable("PYTHONPATH", Python_Lib);
-            Python_Exe = Path.Combine(Python_Home, "python.exe");
+            Python_Exe = Path.Combine(Python_Home, "python2.exe");
 
             //=============
             // Body
@@ -44,6 +44,7 @@ namespace Orias_Python_API
             // Capture the error message if python.exe is not found
             if (!File.Exists(Python_Exe))
             {
+                _Python_State = Python_States.Error;
                 Error_Message = $"python.exe not found at: {Python_Exe}";
                 Results = false;
             }

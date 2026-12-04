@@ -12,14 +12,14 @@ namespace Orias_Python_API
             get { return _Error_Message; } 
         }
 
-        public string Python_State
+        public string? Python_State
         {
             get
             {
                 return _Python_State;
             }
         }
-        private string _Python_State;
+        private string? _Python_State;
 
         public string Initialize_Python()
         /*
@@ -40,7 +40,7 @@ namespace Orias_Python_API
             //=============
             // Variables - Standard
             //=============
-            string Result_Message = string.Empty;
+            //string Result_Message = string.Empty;
 
             //=============
             // Setup Environment

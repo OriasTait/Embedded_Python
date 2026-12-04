@@ -3,7 +3,7 @@
     <File Path="README.md" />
   </Folder>
   <Folder Name="/SRC/" />
-  <Folder Name="/SRC/Python_API .NET 10/">
+  <Folder Name="/SRC/Python_API .NET/">
     <Project Path="SRC/Python_API_NET/Python_API_NET.csproj" Id="b1a16aa8-53d7-4823-88da-e855cbf8b6e4" />
   </Folder>
   <Folder Name="/SRC/Python_API NET Standard/">

@@ -34,12 +34,8 @@ namespace Python_API_NET
             string Result_Message = My_Python_API.Initialize_Python();
 
             // Check if there was an error message and print it to the console
-            //if (!string.IsNullOrEmpty(Result_Message))
             if (My_Python_API.Python_State == "Error")
             {
-                Console.WriteLine("Error initializing Python environment:");
-                Console.WriteLine(My_Python_API.Python_State);
-                Console.WriteLine(Result_Message);
                 Good_Status = false;
             }
 
@@ -50,6 +46,9 @@ namespace Python_API_NET
             }
             else
             {
+                Console.WriteLine("Error initializing Python environment:");
+                Console.WriteLine("Python State: " + My_Python_API.Python_State);
+                Console.WriteLine(Result_Message);
                 Console.WriteLine("Python_API NET test failed.");
             }
 

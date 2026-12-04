@@ -14,9 +14,6 @@ namespace Orias_Python_API
         Initializes the Python environment by setting the necessary environment variables and
         verifying the presence of python.exe.
         -------------------------------------------------------------------------------------------
-        PARAMETERS:
-        - None
-        -------------------------------------------------------------------------------------------
         OUTPUT:
         - Returns true if the Python environment was successfully initialized; otherwise,
           returns false.
@@ -27,12 +24,13 @@ namespace Orias_Python_API
             // Variables - Standard
             //=============
             bool Results = true;
-            string baseDir = AppDomain.CurrentDomain.BaseDirectory;
+            string Base_Dir = AppDomain.CurrentDomain.BaseDirectory;
 
             //=============
             // Setup Environment
             //=============
-            Python_Home = Path.Combine(baseDir, "Python");
+            // Set the Python environment variables
+            Python_Home = Path.Combine(Base_Dir, "Python");
             Python_Lib = Path.Combine(Python_Home, "Lib");
             Environment.SetEnvironmentVariable("PYTHONHOME", Python_Home);
             Environment.SetEnvironmentVariable("PYTHONPATH", Python_Lib);
